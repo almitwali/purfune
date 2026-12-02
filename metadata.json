@@ -1,0 +1,6 @@
+{
+  "name": "عطور أمين — دمياط",
+  "description": "دار عطور أمين في دمياط لصناعة العطور الأصلية بزيوت عطرية نقية وتعتيق بارد يضمن الثبات والفوحان.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
